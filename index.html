@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-title" content="Cat Play">
+    <meta name="theme-color" content="#071014">
+    <title>Cat Play</title>
+    <link rel="stylesheet" href="./src/styles.css">
+  </head>
+  <body>
+    <main class="app-shell" aria-label="Cat play app">
+      <canvas id="play-canvas" aria-label="Cat chase canvas"></canvas>
+
+      <section class="hud" id="hud" aria-label="Play controls">
+        <div class="critter-counts" aria-label="Toy counts">
+          <div class="count-control" data-critter-count="bug">
+            <span>Bug</span>
+            <button type="button" data-count-action="down" data-critter="bug" aria-label="Remove bug">-</button>
+            <strong data-count-value="bug">1</strong>
+            <button type="button" data-count-action="up" data-critter="bug" aria-label="Add bug">+</button>
+          </div>
+          <div class="count-control" data-critter-count="fish">
+            <span>Fish</span>
+            <button type="button" data-count-action="down" data-critter="fish" aria-label="Remove fish">-</button>
+            <strong data-count-value="fish">0</strong>
+            <button type="button" data-count-action="up" data-critter="fish" aria-label="Add fish">+</button>
+          </div>
+          <div class="count-control" data-critter-count="snack">
+            <span>Snack</span>
+            <button type="button" data-count-action="down" data-critter="snack" aria-label="Remove snack">-</button>
+            <strong data-count-value="snack">0</strong>
+            <button type="button" data-count-action="up" data-critter="snack" aria-label="Add snack">+</button>
+          </div>
+          <div class="count-control" data-critter-count="rat">
+            <span>Rat</span>
+            <button type="button" data-count-action="down" data-critter="rat" aria-label="Remove rat">-</button>
+            <strong data-count-value="rat">0</strong>
+            <button type="button" data-count-action="up" data-critter="rat" aria-label="Add rat">+</button>
+          </div>
+        </div>
+
+        <label class="speed-control">
+          <span>Speed</span>
+          <input id="speed" type="range" min="0.65" max="1.65" step="0.05" value="1">
+        </label>
+
+        <button class="icon-button" id="sound-toggle" type="button" aria-pressed="true" title="Sound">Sound</button>
+        <button class="icon-button" id="fullscreen" type="button" title="Fullscreen">Full</button>
+        <button class="icon-button" id="lock" type="button" aria-pressed="false" title="Hide controls">Lock</button>
+      </section>
+
+      <button class="corner-unlock" id="unlock" type="button" aria-label="Show controls">Menu</button>
+      <div class="score-pill" id="score" aria-live="polite">0</div>
+    </main>
+
+    <script type="module" src="./src/app.js"></script>
+  </body>
+</html>
